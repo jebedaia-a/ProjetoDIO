@@ -160,6 +160,6 @@ medusa-bruteforce-lab/
 
 ## ✍️ Autor
 
-Projeto desenvolvido por **[Seu Nome Aqui]** como parte do desafio de projeto da trilha de Segurança da DIO.
+Projeto desenvolvido por **Welber** como parte do desafio de projeto da trilha de Segurança da DIO.
 
 📅 Dezembro de 2026
